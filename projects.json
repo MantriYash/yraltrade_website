@@ -1,0 +1,32 @@
+[
+  {
+    "title": "750 kW Ground-Mounted Solar Project",
+    "location": "Ajmer district, Rajasthan",
+    "capacityKw": 750,
+    "duration": "About to complete",
+    "status": "About to complete",
+    "description": "YRAL Trade project update. The supplied photographs and progress video show the solar-panel mounting structures and electrical infrastructure at the Ajmer district site. Project is about to complete.",
+    "media": "media/projects/Ajmer/750kW-Ground-Mounted-Solar-Project/solar-site-panels.webp",
+    "type": "image"
+  },
+  {
+    "title": "750 kW Ground-Mounted Solar Project",
+    "location": "Ajmer district, Rajasthan",
+    "capacityKw": 750,
+    "duration": "About to complete",
+    "status": "About to complete",
+    "description": "Electrical equipment and site infrastructure at YRAL Trade's 750 kW solar project in Ajmer district.",
+    "media": "media/projects/Ajmer/750kW-Ground-Mounted-Solar-Project/solar-site-electrical-equipment.jpg",
+    "type": "image"
+  },
+  {
+    "title": "750 kW Ground-Mounted Solar Project – Progress Video",
+    "location": "Ajmer district, Rajasthan",
+    "capacityKw": 750,
+    "duration": "About to complete",
+    "status": "About to complete",
+    "description": "Project progress video supplied by YRAL Trade, showing the solar site and installation work.",
+    "media": "media/projects/Ajmer/750kW-Ground-Mounted-Solar-Project/solar-site-progress-video.mp4",
+    "type": "video"
+  }
+]
